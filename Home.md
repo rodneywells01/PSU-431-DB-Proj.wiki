@@ -1,4 +1,15 @@
-Welcome to the PSU-431-DB-Proj wiki!
+# Welcome to the PSU-431-DB-Proj wiki!
 
 Currently, the core content of the app can be found under the 'root' app directory. The code for the [django introductory tutorial](https://docs.djangoproject.com/en/1.10/intro/tutorial01/) can be found under the 'polls' app directory. 
 
+---
+
+## Runing the app 
+- Ensure Django is properly [installed](https://www.djangoproject.com/download/). 
+   - If you are unsure of your installation, open shell of choice and type the following lines:
+      - python 
+      - import django
+      - django.VERSION
+- Navigate to the "mysite" directory of the project (the folder containing 'manage.py') in your shell of choice. 
+- Execute "python manage.py runserver" 
+- Open your browser and navigate to localhost:8000

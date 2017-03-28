@@ -13,3 +13,9 @@ Currently, the core content of the app can be found under the 'root' app directo
 - Navigate to the "mysite" directory of the project (the folder containing 'manage.py') in your shell of choice. 
 - Execute `python manage.py runserver`
 - Open your browser and navigate to "localhost:8000"
+
+---
+
+## Interacting with the database 
+
+Take a look at [sqllitebrowser](http://sqlitebrowser.org/) to view the contents of the database. For adding tables and fields, or making changes of any way to the structure of the database, perform a [django migration](https://docs.djangoproject.com/en/1.10/intro/tutorial02/). 

@@ -11,5 +11,5 @@ Currently, the core content of the app can be found under the 'root' app directo
       - `import django`
       - `django.VERSION`
 - Navigate to the "mysite" directory of the project (the folder containing 'manage.py') in your shell of choice. 
-- Execute "python manage.py runserver" 
-- Open your browser and navigate to localhost:8000
+- Execute `python manage.py runserver`
+- Open your browser and navigate to "localhost:8000"

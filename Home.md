@@ -19,3 +19,11 @@ Currently, the core content of the app can be found under the 'root' app directo
 ## Interacting with the database 
 
 Take a look at [sqllitebrowser](http://sqlitebrowser.org/) to view the contents of the database. For adding tables and fields, or making changes of any way to the structure of the database, perform a [django migration](https://docs.djangoproject.com/en/1.10/intro/tutorial02/). 
+
+--- 
+
+## Developing on the project. 
+
+So far, I (Rodney Wells) have been using PyCharm IDE to develop, but any IDE will do. 
+
+Be sure to update your .gitignore file it ignore all files in the __pycache__ directories, as Python will create compiled python files (.pyc) that clutter the github. 
